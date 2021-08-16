@@ -156,8 +156,8 @@ follow that link."
                            (text (read-from-minibuffer "Query: "))
                            (buffer #f))
   "Queries the default search provider @var{%search-provider-format} using
-@var{buffer}. If buffer is #f which is the default, the query is preformed with a new
-@var{<web-buffer>}."
+@var{buffer}. If buffer is #f which is the default, the query is preformed
+with a new @var{<web-buffer>}."
   (let ((uri (format #f %search-provider-format text)))
     (if buffer
         (buffer-load-uri buffer uri)
